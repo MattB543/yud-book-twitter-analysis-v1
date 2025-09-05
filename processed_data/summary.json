@@ -1,0 +1,13 @@
+{
+  "total_tweets": 449,
+  "total_replies": 1327,
+  "unique_authors": 308,
+  "unique_links": 111,
+  "total_likes": 17115,
+  "total_retweets": 1313,
+  "total_bookmarks": 2222,
+  "date_range": {
+    "start": "2025-05-14T17:49:52+00:00",
+    "end": "2025-05-14T17:49:52+00:00"
+  }
+}
